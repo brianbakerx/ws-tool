@@ -172,6 +172,7 @@ def main():
     cmd = sys.argv[1]
 
     # Dispatch commands
+
     if cmd == "new":
         create_item(sys.argv[2])
 
@@ -184,17 +185,13 @@ def main():
 
         archive(sys.argv[2], sys.argv[3])
 
-    # Support:
-    # ws list
-    # ws list --details
-
+    elif cmd == "list":
         details = "--details" in sys.argv
+        list_items(details=details)
 
-        list_items(details=details)   
-    
     elif cmd == "search":
-        search(sys.argv[2]) 
-   
+        search(sys.argv[2])
+
     elif cmd == "stats":
         stats()
 
