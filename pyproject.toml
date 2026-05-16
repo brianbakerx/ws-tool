@@ -1,0 +1,11 @@
+[project]
+name = "ws"
+version = "0.1.0"
+description = "Workspace CLI"
+dependencies = ["pyyaml"]
+
+[project.scripts]
+ws = "ws.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ws*"]
