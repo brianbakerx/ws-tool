@@ -40,6 +40,7 @@ def make_dirs(path):
     folders = [
         "data/raw",
         "data/processed",
+        "data/databases",
         "src",
         "notebooks",
         "docs",
