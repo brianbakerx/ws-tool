@@ -47,7 +47,8 @@ def make_dirs(path):
         "src/shell",
         "notebooks",
         "docs",
-        "reports"
+        "reports/figures"
+        "reports/tables"
     ]
 
     # Create each subfolder inside the project
