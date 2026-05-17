@@ -41,7 +41,10 @@ def make_dirs(path):
         "data/raw",
         "data/processed",
         "data/databases",
-        "src",
+        "src/sql",
+        "src/python",
+        "src/r",
+        "src/shell",
         "notebooks",
         "docs",
         "reports"
