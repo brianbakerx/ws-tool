@@ -10,6 +10,7 @@ from datetime import datetime
 from ws.commands.list import list_items
 from ws.commands.search import search
 from ws.commands.stats import stats
+from ws.core.templates import write_readme, write_gitignore
 
 # Root workspace directory (single source of truth for storage)
 BASE = os.path.expanduser("~/workspace")
@@ -41,13 +42,16 @@ def make_dirs(path):
         "data/raw",
         "data/processed",
         "data/databases",
-        "src/sql",
+        "src/sql/ingestion",
+        "src/sql/staging",
+        "src/sql/intermediate",
+        "src/sql/marts",
         "src/python",
         "src/r",
         "src/shell",
         "notebooks",
         "docs",
-        "reports/figures"
+        "reports/figures",
         "reports/tables"
     ]
 
@@ -64,7 +68,6 @@ def write_meta(path, meta):
     # filenames no longer need to encode meaning (like dates or tags)
     with open(os.path.join(path, "meta.yaml"), "w") as f:
         yaml.dump(meta, f, sort_keys=False)
-
 
 # -----------------------------
 # Create a new project or tutorial
@@ -127,7 +130,8 @@ def create_item(kind):
     write_meta(path, meta)
 
     # Create README for human notes (optional but useful)
-    open(os.path.join(path, "README.md"), "a").close()
+    write_readme(path, meta)
+    write_gitignore(path)
 
     # Feedback to user
     print(f"\nCreated {kind}: {path}\n")
