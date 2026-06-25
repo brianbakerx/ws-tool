@@ -9,7 +9,7 @@ Personal workspace CLI for managing:
 
 ## Commands
 
-ws new project
-ws list
-ws search sql
-ws stats
+`ws new project`
+`ws list`
+`ws search sql`
+`ws stats`
