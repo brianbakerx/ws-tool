@@ -1,6 +1,6 @@
 # ws
 
-A lightweight command-line tool for organizing data analysis projects and tutorials using filesystem metadata instead of folder naming conventions.
+ws (workspace) is a lightweight command-line tool for organizing data analysis projects and tutorials using filesystem metadata instead of folder naming conventions.
 
 `ws` creates a consistent project structure, stores searchable metadata in `meta.yaml`, and provides commands for listing, searching, archiving, and summarizing your work.
 
